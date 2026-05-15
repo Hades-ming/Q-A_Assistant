@@ -97,7 +97,3 @@ python -m py_compile ".\Q&A_Assistant.py" ".\qa_assistant\app.py" ".\qa_assistan
 ```powershell
 .\scripts\check.ps1
 ```
-
-## 开发建议
-
-生产或团队协作时，建议不要提交 `.env`、`memory_data`、`knowledge_base` 和 `reports` 中的运行时数据。真正需要版本化的是代码、配置模板、文档和测试。
