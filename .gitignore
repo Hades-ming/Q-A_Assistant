@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 本地配置与密钥
+.env
+.env.*
+!.env.example
+
+# 运行时数据
+memory_data/
+learning_report_*.json
+gradio_cached_examples/
+*.log
+
+# 项目生成目录：保留目录本身，忽略运行时内容
+reports/*
+!reports/.gitkeep
+knowledge_base/*
+!knowledge_base/.gitkeep
+data/*
+!data/.gitkeep
+
+# 系统文件
+.DS_Store
+Thumbs.db

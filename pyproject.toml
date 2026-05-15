@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qa-assistant"
+version = "0.1.0"
+description = "基于 HelloAgents 和 Gradio 的智能文档问答助手"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "hello-agents>=0.2.0",
+    "gradio>=6.14.0",
+    "python-dotenv>=1.2.0",
+]
+
+[project.scripts]
+qa-assistant = "qa_assistant.app:main"
+
+[tool.setuptools]
+packages = ["qa_assistant"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
